@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Acme.RedisDemo.Application.Contracts/Acme.RedisDemo.Application.Contracts.csproj" />
+    <Project Path="src/Acme.RedisDemo.Application/Acme.RedisDemo.Application.csproj" />
+    <Project Path="src/Acme.RedisDemo.DbMigrator/Acme.RedisDemo.DbMigrator.csproj" />
+    <Project Path="src/Acme.RedisDemo.Domain.Shared/Acme.RedisDemo.Domain.Shared.csproj" />
+    <Project Path="src/Acme.RedisDemo.Domain/Acme.RedisDemo.Domain.csproj" />
+    <Project Path="src/Acme.RedisDemo.EntityFrameworkCore/Acme.RedisDemo.EntityFrameworkCore.csproj" />
+    <Project Path="src/Acme.RedisDemo.HttpApi.Client/Acme.RedisDemo.HttpApi.Client.csproj" />
+    <Project Path="src/Acme.RedisDemo.HttpApi/Acme.RedisDemo.HttpApi.csproj" />
+    <Project Path="src/Acme.RedisDemo.Web/Acme.RedisDemo.Web.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/Acme.RedisDemo.Application.Tests/Acme.RedisDemo.Application.Tests.csproj" />
+    <Project Path="test/Acme.RedisDemo.Domain.Tests/Acme.RedisDemo.Domain.Tests.csproj" />
+    <Project Path="test/Acme.RedisDemo.EntityFrameworkCore.Tests/Acme.RedisDemo.EntityFrameworkCore.Tests.csproj" />
+    <Project Path="test/Acme.RedisDemo.HttpApi.Client.ConsoleTestApp/Acme.RedisDemo.HttpApi.Client.ConsoleTestApp.csproj" />
+    <Project Path="test/Acme.RedisDemo.TestBase/Acme.RedisDemo.TestBase.csproj" />
+    <Project Path="test/Acme.RedisDemo.Web.Tests/Acme.RedisDemo.Web.Tests.csproj" />
+  </Folder>
+</Solution>
